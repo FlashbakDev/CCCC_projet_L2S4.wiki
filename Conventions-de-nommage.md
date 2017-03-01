@@ -46,7 +46,7 @@ switch( [conditions] ){
 }
 ```
 
-4. Boucles : 
+* Boucles : 
 ```C
 for( int i = 0; i < 10; i++ ){
 

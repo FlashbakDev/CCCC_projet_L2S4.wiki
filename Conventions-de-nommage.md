@@ -6,8 +6,11 @@ Type maVariable
 * Fonctions : 
 ```C
 [Type] MaFonction([arguments]);
-bool IsFonctionBooleenne([arguments]);
-[Type] GetMaVariable([arguments]);
+
+[Type] MaFonction([arguments]){
+
+    [instructions]
+}
 ```
 
 * Conditions : 

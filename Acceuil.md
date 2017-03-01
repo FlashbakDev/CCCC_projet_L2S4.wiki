@@ -1,4 +1,11 @@
-### Bienvenue sur le wiki du projet Candy Crush Clone en C !
+## Bienvenue sur le wiki du projet Candy Crush Clone en C !
 
-* Outils utilisés
-* Conventions de nommage
+### Générale
+
+* [[Cadre du projet|Cadre-du-projet]]
+* [[Outils utilisés|Outils-utilisés]]
+
+### Technique
+
+* [[Conventions de nommage|Conventions de nommage]]
+* [[Rappels|Rappels]]

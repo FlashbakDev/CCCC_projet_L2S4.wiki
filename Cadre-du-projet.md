@@ -27,3 +27,5 @@ quand les pièces tombent pour remplir les trous, de nouveaux alignements peuven
 produire ce qui conduit à de nouvelles disparitions de jetons et ainsi de suite. Le joueur pourra
 à nouveau jouer quand le plateau ne contiendra plus d’alignements de jetons, à condition bien
 sûr qu’il lui reste des coups à jouer ou qu’il y ait des coups possibles.
+
+Pour plus de détails, voir le [[cahier des charges|Cahier-des-charges]].

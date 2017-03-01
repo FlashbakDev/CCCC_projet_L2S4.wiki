@@ -1,16 +1,16 @@
-1. Variables :
-    * `Type maVariable`
+* Variables : 
+```C
+Type maVariable
+```
 
-1. Fonctions :
-
+* Fonctions : 
 ```C
 [Type] MaFonction([arguments]);
 bool IsFonctionBooleenne([arguments]);
 [Type] GetMaVariable([arguments]);
 ```
 
-1. Bloques d'instructions : 
-
+* Conditions : 
 ```C
 if( [conditions] ){
 
@@ -24,8 +24,6 @@ else{
 
     [instructions]
 }
-
-//=====================
 
 switch( [conditions] ){
 
@@ -46,8 +44,14 @@ switch( [conditions] ){
         [instructions]
     }
 }
+```
 
-//=====================
+4. Boucles : 
+```C
+for( int i = 0; i < 10; i++ ){
+
+    [instructions]
+}
 
 while( [conditions] ){
 
@@ -59,6 +63,5 @@ do{
     [instructions]
 
 }while( [conditions] );
-
 ```
 

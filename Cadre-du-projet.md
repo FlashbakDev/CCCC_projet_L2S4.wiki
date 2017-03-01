@@ -2,7 +2,7 @@
 
 Le jeu se joue sur un tableau de N x M cases (N et M sont des paramètres) rempli de jetons de couleur (chaque jeton a une couleur parmi J couleurs. J est aussi un paramètre). Le joueur dispose de K coups.
 
-Le jeu de base se joue à un seul joueur. Le joueur joue tour à tour ses coups. Le jeu s’arrête lorsqu’il n’a plus de coups à jouer (il a joué ses K coups) ou qu’il ne peut plus jouer aucun coup valide.
+Le jeu de base se joue à un seul joueur. Le joueur joue tour à tour ses coups. Le jeu s’arrête lorsque il n’a plus de coups à jouer (il a joué ses K coups) ou qu’il ne peut plus jouer aucun coup valide.
 
 Pour jouer, le joueur choisit une case du tableau et indique s’il veut déplacer son jeton vers le haut, le bas, la gauche ou la droite. Le jeton est alors échangé avec le jeton situé sur la case adjacente dans la direction indiquée (si la direction de mouvement est possible : quand le jeton est sur le bord, on ne peut pas aller vers l’extérieur du tableau). Le coup à jouer doit être valide.
 

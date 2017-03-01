@@ -1,1 +1,1 @@
-Projet de Licence 2 informatique ( groupe de 2 )
+Projet Licence 2 informatique 2017

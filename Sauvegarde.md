@@ -19,7 +19,7 @@ des fichiers nomDeLaMission.mission contiendrons diverses mission pouvant être 
     <width>xx</width>
     <height>xx</height>
     <nbMove>xx</nbMove>
-    <tokens>x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x</tokens>
+    <tokens>x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x</tokens>
 </mission>
 ```
 

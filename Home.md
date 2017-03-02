@@ -8,11 +8,6 @@
 ### Technique
 
 * [[Cahier des charges|Cahier-des-charges]]
-* [[Conventions de nommage|Conventions de nommage]]
-* [[Rappels|Rappels]]
-
-### Options
-
 * [[Pions Spéciaux|Pions Spéciaux]]
 * [[Alignements|Alignements]]
 * [[Plateaux Spéciaux|Plateaux-Spéciaux]]
@@ -23,5 +18,10 @@
 * [[Propositions|Propositions]]
 
 ### Annexes
+
+* [[Conventions de nommage|Conventions de nommage]]
+* [[Rappels|Rappels]]
+
+### Autre
 
 * [[Remerciements|Remerciements]]

@@ -2,9 +2,8 @@
 
 * [[Cadre du projet|Cadre-du-projet]]
 
-### Technique
+### [[Cahier des charges|Cahier-des-charges]]
 
-* [[Cahier des charges|Cahier-des-charges]]
 * [[Pions Spéciaux|Pions Spéciaux]]
 * [[Alignements|Alignements]]
 * [[Plateaux Spéciaux|Plateaux-Spéciaux]]

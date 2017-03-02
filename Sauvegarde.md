@@ -1,6 +1,6 @@
 > * Sauvegarde / Chargement de partie avec gestion des meilleurs scores.
 
-* Un fichier joueur.info contiendra toute les information sur le joueur et ce qu'il à accomplie dans le jeu ( meilleur score, missions effectué, nombre de coups moyen etc ... ).
+Un fichier joueur.info contiendra toute les information sur le joueur et ce qu'il à accomplie dans le jeu ( meilleur score, missions effectué, nombre de coups moyen etc ... ).
 
 ```xml
 <infos>
@@ -12,7 +12,7 @@
 </infos>
 ```
 
-* des fichiers nomDeLaMission.mission contiendrons diverses mission pouvant être chargé et jouer directement. Il sera aussi possible de créer des missions et de les enregistrer sous ce format.
+des fichiers nomDeLaMission.mission contiendrons diverses mission pouvant être chargé et jouer directement. Il sera aussi possible de créer des missions et de les enregistrer sous ce format.
 
 ```xml
 <mission>

@@ -9,9 +9,6 @@
     * **[[Multi-joueur|Multi-joueur]]**
     * **[[Cartes|Cartes]]**
     * **[[Propositions|Propositions]]**
-* **[[Annexes|Annexes]]**
-    * **[[Outils utilisés|Outils-utilisés]]**
-    * **[[Conventions de nommage|Conventions de nommage]]**
-    * **[[Rappels|Rappels]]**
-* **[[Autre|Autre]]**
-    * **[[Remerciements|Remerciements]]**
+* **[[Outils utilisés|Outils-utilisés]]**
+* **[[Conventions de nommage|Conventions de nommage]]**
+* **[[Rappels|Rappels]]**

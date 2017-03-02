@@ -1,5 +1,3 @@
-###Consignes###
-
 > * En plus de faire disparaître les pions, un alignement de 4 pions de même couleur fait apparaître un pion spécial de cette couleur qui lorsque il est lui-même aligné avec 3, 4 ou 5 pions de sa couleur, va faire disparaître (aléatoirement) tous les pions verticalement ou horizontalement (en donnant des points évidemment).
 
 Une ligne de 4 jetons ou plus aura une chance de faire apparaître aléatoirement sur l'un des jetons alignés un jeton spéciale de la couleur de la ligne : 

@@ -4,3 +4,4 @@
 * SDL 2.0
 * Photoshop CS6 Portable
 * Github
+* [[libxml2|http://www.xmlsoft.org]]

@@ -13,6 +13,6 @@
 
 ***
 
-* [[Remerciments|Remerciments]]
+* [[Remerciements|Remerciements]]
 
 ***

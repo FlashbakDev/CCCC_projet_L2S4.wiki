@@ -4,4 +4,4 @@ Etant donné que le jeu ce joue à la souris, le multi-joueur pourra être fonct
 
 > * Chacun sa couleur : Chaque joueur se voit attribuer une couleur qui lui apporte des avantages, mais si sa couleur disparaît, le joueur a perdu.
 
-Des cartes avantages pourrons être distribuer à un joueur effectuant une action rapportant un certain nombre de points ou en éliminant certaines couleurs etc... une partie de ce type ce jouera de 2 à 4 joueurs sur une même grille synchronisé entre les joueurs.
+Des [[Cartes|Cartes]] avantages pourrons être distribuer à un joueur effectuant une action rapportant un certain nombre de points ou en éliminant certaines couleurs etc... une partie de ce type ce jouera de 2 à 4 joueurs sur une même grille synchronisé entre les joueurs.

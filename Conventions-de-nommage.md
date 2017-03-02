@@ -1,6 +1,6 @@
 * Variables : 
 ```C
-Type maVariable
+Type maVariable;
 ```
 
 * Fonctions : 

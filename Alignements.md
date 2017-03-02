@@ -8,7 +8,7 @@ Les lignes coudé ferons apparaître un jeton spéciale multicolore à l'endroit
 
 ![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Token_multi.png)
 
-Apres que ce pion ai été déplacé suite à la formation d'une ligne, il fera disparaître de la grille tout les jetons de la couleur du jeton qui été à cette place. 
+Apres que ce pion ai été déplacé suite à la formation d'une ligne, il fera disparaître de la grille tout les jetons de la couleur du jeton qui était à cette place. 
 
 >Déblocage : Au lieu de finir le jeu lorsque le joueur ne peut plus jouer, on autorise des coups qui autrement ne serait pas valides (avec une pénalité en points), ou bien on réorganise le plateau pour arriver à une configuration avec des coups valides.
 

@@ -1,7 +1,4 @@
-### Générale
-
-* [[Cadre du projet|Cadre-du-projet]]
-
+### [[Cadre du projet|Cadre-du-projet]]
 ### [[Cahier des charges|Cahier-des-charges]]
 
 * [[Pions Spéciaux|Pions Spéciaux]]

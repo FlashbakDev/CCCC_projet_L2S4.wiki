@@ -17,8 +17,4 @@ Chacun de ces jetons laisse voir par l'orientation de ses rayures si il fera dis
 
 > * En plus de faire disparaître les pions, un alignement de 5 pions de même couleur fait apparaître un pion spécial qui, si on le déplace sur un pion de couleur X ou qu’un pion de couleur X est déplacé sur lui, fait disparaître tous les pions de couleur X du plateau en donnant des points évidemment).
 
-Une ligne de 5 jetons fera apparaître un jeton spéciale multicolore sur la case du milieu de la ligne : 
-
-![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Token_multi.png)
-
-Apres que ce pion ai été déplacé suite à la formation d'une ligne, il fera disparaître de la grille tout les jetons de la couleur du jeton qui été à cette place.
+Ce jeton n’apparaîtra que lors de forme spéciale, voir [[Alignements|Alignements]]. Cela permet de conserver des mécaniques simple, une ligne ne fera pas la même chose qu'une coudée.

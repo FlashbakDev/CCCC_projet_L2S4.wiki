@@ -2,8 +2,6 @@
 
 * [[Cadre du projet|Cadre-du-projet]]
 
-***
-
 ### Technique
 
 * [[Cahier des charges|Cahier-des-charges]]
@@ -16,15 +14,11 @@
 * [[Cartes|Cartes]]
 * [[Propositions|Propositions]]
 
-***
-
 ### Annexes
 
 * [[Outils utilisés|Outils-utilisés]]
 * [[Conventions de nommage|Conventions de nommage]]
 * [[Rappels|Rappels]]
-
-***
 
 ### Autre
 

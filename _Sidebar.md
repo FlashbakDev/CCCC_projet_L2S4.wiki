@@ -19,5 +19,3 @@
 ***
 
 * **[[Remerciements|Remerciements]]**
-
-***

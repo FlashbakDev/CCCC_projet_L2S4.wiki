@@ -1,5 +1,3 @@
-Soutenance le 5 mai.
-
 ### [[Cadre du projet|Cadre-du-projet]]
 ### [[Cahier des charges|Cahier-des-charges]]
 

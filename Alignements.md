@@ -6,7 +6,7 @@ On ne considérera pas les lignes diagonales, facilitant trop le jeu et n’appo
 
 Les lignes coudé ferons apparaître un jeton spéciale multicolore à l'endroit de la coudée : 
 
-![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Token_multi.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_multi.png)
 
 Apres que ce pion ai été déplacé suite à la formation d'une ligne, il fera disparaître de la grille tout les jetons de la couleur du jeton qui était à cette place. 
 

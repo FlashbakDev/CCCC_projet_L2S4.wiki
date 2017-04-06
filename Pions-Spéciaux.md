@@ -1,6 +1,6 @@
 > * En plus de faire disparaître les pions, un alignement de 4 pions de même couleur fait apparaître un pion spécial de cette couleur qui lorsque il est lui-même aligné avec 3, 4 ou 5 pions de sa couleur, va faire disparaître (aléatoirement) tous les pions verticalement ou horizontalement (en donnant des points évidemment).
 
-Une ligne de 4 jetons ou plus aura une chance de faire apparaître aléatoirement sur l'un des jetons alignés un jeton spéciale de la couleur de la ligne : 
+Une ligne de 4 jetons fera apparaître aléatoirement sur l'un des jetons alignés un jeton spéciale de la couleur de la ligne : 
 
 ![Token_red_horizontal](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_red_horizontal.png)
 ![Token_red_vertical](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_red_vertical.png)

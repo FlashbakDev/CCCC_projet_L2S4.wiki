@@ -6,9 +6,20 @@ On ne considérera pas les lignes diagonales, facilitant trop le jeu et n’appo
 
 Les lignes coudé ferons apparaître un jeton spéciale multicolore à l'endroit de la coudée : 
 
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_red_packed.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_blue_packed.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_green_packed.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_yellow_packed.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_purple_packed.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_orange_packed.png)
+
+Une ligne formé avec ces jetons ferons exploser un carré de 3x3.
+
+Une ligne de 5 jetons fera apparaître un jeton multicolore au centre de la ligne :
+
 ![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_multi.png)
 
-Apres que ce pion ai été déplacé suite à la formation d'une ligne, il fera disparaître de la grille tout les jetons de la couleur du jeton qui était à cette place. 
+Apres que ce pion ai été déplacé sur une couleur, il fera disparaître de la grille tout les jetons de la couleur du jeton qui était à cette place. 
 
 >Déblocage : Au lieu de finir le jeu lorsque le joueur ne peut plus jouer, on autorise des coups qui autrement ne serait pas valides (avec une pénalité en points), ou bien on réorganise le plateau pour arriver à une configuration avec des coups valides.
 

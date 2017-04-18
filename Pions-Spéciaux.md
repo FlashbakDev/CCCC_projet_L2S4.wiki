@@ -2,7 +2,7 @@
 
 Une ligne de 4 jetons fera apparaître aléatoirement sur l'un des jetons alignés un jeton spéciale de la couleur de la ligne : 
 
-![Token_red_horizontal](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_red_horizontal.png)
+![Token_red_horizontal](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewelery/Token_red_horizontal.png)
 ![Token_red_vertical](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_red_vertical.png)
 ![Token_blue_horizontal](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_blue_horizontal.png)
 ![Token_blue_vertical](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_blue_vertical.png)

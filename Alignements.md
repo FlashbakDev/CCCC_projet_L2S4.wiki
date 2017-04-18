@@ -6,12 +6,12 @@ On ne considérera pas les lignes diagonales, facilitant trop le jeu et n’appo
 
 Les lignes coudé ferons apparaître un jeton spéciale multicolore à l'endroit de la coudée : 
 
-![Token_red_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_red_packed.png)
-![Token_blue_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_blue_packed.png)
-![Token_green_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_green_packed.png)
-![Token_yellow_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_yellow_packed.png)
-![Token_purple_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_purple_packed.png)
-![Token_orange_packed](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_orange_packed.png)
+![Token_red_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_red_bomb.png)
+![Token_blue_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_blue_bomb.png)
+![Token_green_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_green_bomb.png)
+![Token_yellow_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_yellow_bomb.png)
+![Token_purple_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_purple_bomb.png)
+![Token_orange_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_orange_bomb.png)
 
 Une ligne formé avec ces jetons ferons exploser un carré de 3x3.
 

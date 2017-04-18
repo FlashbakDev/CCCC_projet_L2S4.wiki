@@ -2,8 +2,8 @@
 
 Des jetons spéciaux pourrons apparaître aléatoirement sur la grille.
 
-![Token_special1](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_special1.png)
-![Token_special2](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Token_special2.png)
+![Token_special1](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_special1.png)
+![Token_special2](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_special2.png)
 
 Il y aura aussi la possibilité de choisir un niveau de difficulté plus élevé impliquant des "trous" dans la grille empêchant certains alignements.
 

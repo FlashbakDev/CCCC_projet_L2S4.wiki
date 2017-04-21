@@ -2,25 +2,23 @@
 
 Un fichier joueur.info contiendra toute les information sur le joueur et ce qu'il à accomplie dans le jeu ( meilleur score, missions effectué, nombre de coups moyen etc ... ).
 
-```xml
-<infos>
-    <score1>xxx</score1>
-    <score2>xxx</score2>
-    <score3>xxx</score3>
-    <nbAverageMove>xxx</nbAverageMove>
-    <lastMissionsUnlock>xxx</lastMissionsUnlock>
-</infos>
-```
+des fichiers nomDuPuzzle.puz contiendrons divers puzzles pouvant être chargés et joués directement. Il sera aussi possible de créer des puzzles et de les enregistrer sous ce format.
 
-des fichiers nomDeLaMission.mission contiendrons diverses mission pouvant être chargé et jouer directement. Il sera aussi possible de créer des missions et de les enregistrer sous ce format.
+exemple :
 
-```xml
-<mission>
-    <width>xx</width>
-    <height>xx</height>
-    <nbMove>xx</nbMove>
-    <tokens>x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x</tokens>
-</mission>
+```txt
+10 10
+1 6
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    5 6    5 6    5 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    6 6    0 1    0 0    6 6    6 6    6 6    6 6    
+6 6    6 6    6 6    0 0    0 0    0 1    0 1    6 6    6 6    6 6    
 ```
 
 > * Reprise du jeu : Reprise d’une partie, sauvegardée avant la fin.

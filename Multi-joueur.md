@@ -1,3 +1,5 @@
+[WIP] Option non implanté pour l'instant !
+
 > * Jeu à deux joueurs (voire plus), le but étant de gagner plus de points que l’adversaire.
 
 Etant donné que le jeu ce joue à la souris, le multi-joueur pourra être fonctionnel en ligne sur des machines différentes de 2 joueurs sur des grilles distinctes, les 2 joueurs pouvant interagir avec la grille de l'autre avec certaines [[cartes|Cartes]].

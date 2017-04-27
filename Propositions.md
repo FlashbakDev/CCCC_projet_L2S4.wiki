@@ -9,7 +9,7 @@ Voir [[multi-joueur|multi-joueur]].
 
 > * jouer contre l’ordinateur (avec si possible un ordinateur qui ne joue pas de manière trop mauvaise, ….).
 
-Possibilité d’affronter l'ordinateur en mode multi-joueur local.
+[WIP] Possibilité d’affronter l'ordinateur en mode multi-joueur local.
 
 > * Arrivage des pions d'un coté aléatoire.
 

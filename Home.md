@@ -6,8 +6,8 @@
 * [[Plateaux Spéciaux|Plateaux-Spéciaux]]
 * [[Sauvegarde|]]
 * [[Aide|Aide]]
-* [[Multi-joueur|Multi-joueur]]
-* [[Cartes|Cartes]]
+* [[[WIP] Multi-joueur|Multi-joueur]]
+* [[[WIP] Cartes|Cartes]]
 * [[Propositions|Propositions]]
 
 ### [[Outils utilisés|Outils-utilisés]]

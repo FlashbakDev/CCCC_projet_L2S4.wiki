@@ -1,8 +1,8 @@
 > * Sauvegarde / Chargement de partie avec gestion des meilleurs scores.
 
-Un fichier joueur.info contiendra toute les information sur le joueur et ce qu'il à accomplie dans le jeu ( meilleur score, missions effectué, nombre de coups moyen etc ... ).
+[WIP] Un fichier joueur.info contiendra toute les information sur le joueur et ce qu'il à accomplie dans le jeu ( meilleur score, missions effectué, nombre de coups moyen etc ... ).
 
-des fichiers nomDuPuzzle.puz contiendrons divers puzzles pouvant être chargés et joués directement. Il sera aussi possible de créer des puzzles et de les enregistrer sous ce format.
+Des fichiers nomDuPuzzle.puz contiendrons divers puzzles pouvant être chargés et joués directement. Il sera aussi possible de créer des puzzles et de les enregistrer sous ce format.
 
 exemple :
 

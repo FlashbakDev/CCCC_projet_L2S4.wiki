@@ -14,3 +14,5 @@
 ### [[Conventions de nommage|Conventions de nommage]]
 ### [[Rappels|Rappels]]
 ### [[Démos|Démos]]
+
+N.B : Les notion prédécé du sigle [WIP] ( Work In Progress ) ne sont pas encore implémenté.

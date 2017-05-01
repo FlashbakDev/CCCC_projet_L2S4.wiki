@@ -1,4 +1,4 @@
-##Jeu de base :
+## Jeu de base :
 
 Le jeu se joue sur un tableau de N x M cases (N et M sont des paramètres) rempli de jetons de couleur (chaque jeton a une couleur parmi J couleurs. J est aussi un paramètre). Le joueur dispose de K coups.
 

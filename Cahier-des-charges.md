@@ -1,4 +1,4 @@
-##Fonctionnalités du jeu.
+## Fonctionnalités du jeu.
 
 Au début d’une partie, le tableau est rempli aléatoirement par des jetons.
 

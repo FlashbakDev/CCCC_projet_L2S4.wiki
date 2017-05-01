@@ -1,1 +1,1 @@
-Démonstration du token multi et des nouvelles apparences : https://youtu.be/WvI3oYTUOiQ
+Démonstration du jeton multicolore et des apparences provisoires : https://youtu.be/WvI3oYTUOiQ

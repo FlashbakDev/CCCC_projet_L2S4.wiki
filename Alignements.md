@@ -6,18 +6,18 @@ On ne considérera pas les lignes diagonales, facilitant trop le jeu et n’appo
 
 Les lignes coudé ferons apparaître un jeton spéciale multicolore à l'endroit de la coudée : 
 
-![Token_red_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_red_bomb.png)
-![Token_blue_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_blue_bomb.png)
-![Token_green_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_green_bomb.png)
-![Token_yellow_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_yellow_bomb.png)
-![Token_purple_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_purple_bomb.png)
-![Token_orange_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_orange_bomb.png)
+![Token_red_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_red_bomb.png)
+![Token_blue_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_blue_bomb.png)
+![Token_green_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_green_bomb.png)
+![Token_yellow_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_yellow_bomb.png)
+![Token_purple_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_purple_bomb.png)
+![Token_orange_bomb](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_orange_bomb.png)
 
 Une ligne formé avec ces jetons ferons exploser un carré de 3x3.
 
 Une ligne de 5 jetons fera apparaître un jeton multicolore au centre de la ligne :
 
-![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_multi.png)
+![Token_multi](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Jewellery/Token_multi.png)
 
 Apres que ce pion ai été déplacé sur une couleur, il fera disparaître de la grille tout les jetons de la couleur du jeton qui était à cette place. 
 

@@ -1,6 +1,6 @@
 > Plateau surprise : On propose des plateaux spéciaux avec des trous ou des cases spéciales (avec des bombes cachées, des pièges ou des surprises).
 
-Des jetons spéciaux pourrons apparaître aléatoirement sur la grille.
+[WIP] Des jetons spéciaux pourrons apparaître aléatoirement sur la grille.
 
 ![Token_special1](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_special1.png)
 ![Token_special2](https://github.com/FlashbakDev/CCCC_projet_L2S4/blob/master/CandyCrushCloneC/data/Tokens/Default/Token_special2.png)

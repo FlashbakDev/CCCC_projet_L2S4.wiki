@@ -4,4 +4,5 @@
 * SDL 2.0
 * Photoshop CS6 Portable
 * Github
-* [[libxml2|http://www.xmlsoft.org]]
+* [yEd](https://www.yworks.com/products/yed) ( Flowchart )
+* [game-icons](http://game-icons.net/)

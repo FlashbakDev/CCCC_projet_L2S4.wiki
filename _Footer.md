@@ -1,1 +1,1 @@
-Projet Licence 2 informatique 2017
+Projet Licence 2 informatique 2017 - Groupe Desbouchages / Rousseau
